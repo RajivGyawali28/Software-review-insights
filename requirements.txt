@@ -1,1 +1,21 @@
+# Core data processing and visualization
+pandas
+numpy
+matplotlib
 
+# NLP, embeddings, and dataset loading
+spacy
+sentence-transformers
+datasets
+
+# Clustering
+scikit-learn
+
+# Gradio dashboard
+gradio
+
+# Gemini API
+google-genai
+
+# spaCy English model is installed separately:
+# python -m spacy download en_core_web_sm
